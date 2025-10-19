@@ -1,3 +1,95 @@
-.about {
-    padding: 240px;
+.about-page {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  color: #1f2a38;
+  line-height: 1.8;
+}
+
+/* ===== HERO SECTION ===== */
+.about-hero {
+  position: relative;
+  background-image: url("C:\Users\DELL\Desktop\project\ScholarHub\frontend\public\img\b.jpeg"); /* replace with your banner image */
+  background-size: cover;
+  background-position: center;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.about-hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 32, 91, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.95;
+}
+
+/* ===== ABOUT SECTION ===== */
+.about-section {
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+  padding: 80px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.about-section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #1f2a38;
+}
+
+.about-section h2 span {
+  color: #004aad;
+}
+
+.about-section p {
+  font-size: 1.05rem;
+  color: #333;
+  margin-bottom: 1.3rem;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .about-hero {
+    height: 300px;
+  }
+
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .about-section {
+    padding: 60px 15px;
+  }
+
+  .about-section h2 {
+    text-align: center;
+  }
 }
