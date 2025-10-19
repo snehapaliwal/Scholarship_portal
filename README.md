@@ -39,34 +39,6 @@ Check out the full **System Workflow Diagram** below:
 ➡️ [Click to Open Diagram](https://gitdiagram.com/disha-satpute/scholarhub)
 
 
-🖼️ Website Screenshots -
--
-#### 🔎 Home page
-![Homepage](./website-img/home.png)
-
-#### 👩🏼‍💻 Login page
-![Loginpage](./website-img/login.png)
-
-#### 👤 User Profile Page
-![User Profile](./website-img/user-profile.png)
-
-#### 🧾 Scholarship Details Page
-![Scholarship Details](./website-img/scholarship-details.png)
-
-#### 📋 keyword Search
-![keyword](./website-img/by%20keyword.png)
-
-#### 📋 Filtered Search
-![Filters](./website-img/filter.png)
-
-#### 👤 Admin Profile
-![Admin Profile](./website-img/admin.png)
-
-#### 👤 Admin Dashboard
-![Dashboard](./website-img/admin-dashboard.png)
-
-#### 🌟 Add Scholarship
-![form](./website-img/add-form.png)
 
 ------------------------------------------------------------------------------------------------------------------------
 ☑️INSTALLATION -
@@ -109,5 +81,6 @@ node server.js
 # In /client
 npm start
 ````
+
 
 
