@@ -1,4 +1,3 @@
-## 🎯B.Tech Second Year Minor Project 
 
 ### Title: ScholarHub – Student Scholarship Discovery & Management System
 
@@ -30,17 +29,6 @@ To develop a full-stack web application that allows students to discover, filter
 -
 ScholarHub addresses a major gap in centralized scholarship discovery. With an intuitive UI, smart filters and give information about all types of scholarships(Government,Private,NGO-based,Fellowships) it empowers students to make informed decisions and allows organization to promote transparency. It can significantly enhance awareness and access to financial aid.
 
-📈 ScholarHub Workflow Diagram -
--
-
-🚀 Want to understand how ScholarHub works behind the scenes?
-Check out the full **System Workflow Diagram** below:
-
-➡️ [Click to Open Diagram](https://gitdiagram.com/disha-satpute/scholarhub)
-
-
-
-------------------------------------------------------------------------------------------------------------------------
 ☑️INSTALLATION -
 -
 - Just, Clone this repository : 
@@ -81,6 +69,7 @@ node server.js
 # In /client
 npm start
 ````
+
 
 
 
